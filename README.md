@@ -1,2 +1,2 @@
 # cisa-privacy-policy
-Privacy policy for google play store app "CISA"
+This repository hosts the Privacy Policy for the Commercial Inspection Side App (CISA).
